@@ -1,0 +1,117 @@
+/* Umumiy sahifa */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #000000, #1a1a1a);
+  color: #f8f8f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Asosiy konteyner */
+.wrapper {
+  max-width: 900px;
+  width: 90%;
+  background: rgba(255, 255, 0, 0.05);
+  border: 1px solid rgba(255, 230, 0, 0.2);
+  border-radius: 20px;
+  padding: 50px 60px;
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.15);
+  backdrop-filter: blur(12px);
+  transition: 0.3s ease;
+  animation: fadeIn 1.3s ease-in-out;
+}
+
+.wrapper:hover {
+  box-shadow: 0 0 45px rgba(255, 215, 0, 0.5);
+  transform: scale(1.02);
+}
+
+/* H1 */
+h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  text-align: center;
+  background: linear-gradient(90deg, #ffea00, #ffd000);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 20px rgba(255, 230, 0, 0.9),
+               0 0 40px rgba(255, 215, 0, 0.4);
+  margin-bottom: 15px;
+  animation: glow 2s infinite alternate;
+}
+
+/* H2 */
+h2 {
+  font-size: 1.6rem;
+  text-align: center;
+  color: #fff;
+  font-weight: 400;
+  text-shadow: 0 0 10px rgba(255, 255, 0, 0.4);
+  margin-bottom: 35px;
+}
+
+/* Ro‘yxat */
+ol {
+  background: rgba(255, 255, 0, 0.06);
+  padding: 25px 40px;
+  border-radius: 15px;
+  box-shadow: inset 0 0 20px rgba(255, 215, 0, 0.08);
+  text-align: left;
+  margin-bottom: 35px;
+}
+
+ol li {
+  font-size: 1.1rem;
+  color: #fff;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255, 215, 0, 0.15);
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.6);
+}
+
+ol li:last-child {
+  border-bottom: none;
+}
+
+/* H3 */
+h3 {
+  font-size: 1.4rem;
+  color: #ffdd00;
+  text-shadow: 0 0 12px rgba(255, 215, 0, 0.8),
+               0 0 25px rgba(255, 255, 0, 0.5);
+  letter-spacing: 1px;
+  margin-top: 30px;
+}
+
+/* P */
+p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #f5f5f5;
+  margin-top: 12px;
+  text-align: justify;
+  text-shadow: 0 0 10px rgba(255, 255, 0, 0.25);
+}
+
+/* Animatsiyalar */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.5),
+                 0 0 20px rgba(255, 255, 0, 0.4);
+  }
+  to {
+    text-shadow: 0 0 25px rgba(255, 230, 0, 0.9
